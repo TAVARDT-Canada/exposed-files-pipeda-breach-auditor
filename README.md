@@ -103,4 +103,4 @@ Yes. It performs only 12 read-only HTTP GET requests.
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. All rights reserved.
